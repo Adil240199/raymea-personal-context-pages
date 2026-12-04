@@ -1,4 +1,4 @@
-const CACHE_NAME = "aray-personal-context-v1";
+const CACHE_NAME = "raymea-personal-context-v1";
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
